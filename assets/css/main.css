@@ -135,6 +135,11 @@ section {
   display: none;
 }
 
+/* Override Bootstrap's .fade (opacity: 0), which otherwise hides the photo once the fade animation ends */
+.mySlides.fade {
+  opacity: 1;
+}
+
 /* Next & previous buttons */
 .prev, .next {
   cursor: pointer;
